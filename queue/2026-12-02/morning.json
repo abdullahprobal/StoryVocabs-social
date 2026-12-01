@@ -1,0 +1,73 @@
+{
+ "id": "20261202-mo-6bbc97",
+ "date": "2026-12-02",
+ "slot": "morning",
+ "pillar": "confusables",
+ "status": "pending",
+ "hook_style": "question",
+ "content": {
+  "pillar": "confusables",
+  "title_bn": "Eligible না Illegible — কোনটা কখন?",
+  "pair": [
+   {
+    "word": "Eligible",
+    "pos": "",
+    "difficulty": "Intermediate",
+    "phonetic": "/ˈɛlɪdʒəbəl/",
+    "gloss_bn": "যোগ্য, উপযুক্ত",
+    "meaning_bn": "কোনো কিছু করার বা পাওয়ার জন্য উপযুক্ত বা যোগ্য হওয়া।",
+    "meaning_en": "Having the right to do or obtain something; qualified.",
+    "example": "",
+    "synonym": "",
+    "antonym": ""
+   },
+   {
+    "word": "Illegible",
+    "pos": "",
+    "difficulty": "Intermediate",
+    "phonetic": "/ɪˈlɛdʒəbəl/",
+    "gloss_bn": "পড়া যায় না,",
+    "meaning_bn": "এত অস্পষ্ট হাতের লেখা যা একদমই পড়া যায় না।",
+    "meaning_en": "Impossible or very difficult to read; unreadable handwriting.",
+    "example": "",
+    "synonym": "",
+    "antonym": ""
+   }
+  ],
+  "difference_bn": "Eligible মানে হলো কোনো কিছুর জন্য যোগ্য বা উপযুক্ত হওয়া। আর Illegible মানে হাতের লেখা এত খারাপ যে পড়া যায় না।",
+  "memory_tip_bn": ""
+ },
+ "caption_fb": "Eligible আর Illegible দেখলে exam-এ কনফিউজড হও?\n\nEligible হয় কোনো candidate বা applicant। মানে সে উপযুক্ত।\n\nআর Illegible হয় হাতের লেখা বা signature। মানে, পড়া যায় না এমন।\n\nMCQ-তে 'unreadable' বা 'indecipherable' থাকলে Illegible, আর 'qualified' বা 'suitable' থাকলে Eligible।\n\nতোমার হাতের লেখা কি Illegible? 😅\n\nফ্রি প্যাক দিয়ে আজই শুরু করো\nstoryvocabs.com/mixup/1202\n\n#StoryVocabs #EnglishVocabulary #BCS",
+ "caption_ig": "Eligible আর Illegible দেখলে exam-এ কনফিউজড হও?\n\nEligible হয় কোনো candidate বা applicant। মানে সে উপযুক্ত।\n\nআর Illegible হয় হাতের লেখা বা signature। মানে, পড়া যায় না এমন।\n\nMCQ-তে 'unreadable' বা 'indecipherable' থাকলে Illegible, আর 'qualified' বা 'suitable' থাকলে Eligible।\n\nতোমার হাতের লেখা কি Illegible? 😅\n\nফ্রি প্যাক দিয়ে আজই শুরু করো — link in bio\n.\n.\n#StoryVocabs #EnglishVocabulary #BCS #BankJob #ExamVocab #DUAdmissions #IELTSPrep #Vocabulary",
+ "first_comment": "",
+ "comment_delay_minutes": 0,
+ "media": [
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-02/morning/slide_01_cover.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-02/morning/slide_02_pair.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-02/morning/slide_03_rule.png"
+ ],
+ "media_urls": [
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-02/morning/20261202-mo-6bbc97/slide_01_cover.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-02/morning/20261202-mo-6bbc97/slide_02_pair.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-02/morning/20261202-mo-6bbc97/slide_03_rule.png"
+ ],
+ "story_media": "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-02/morning/story_1080x1920.png",
+ "backdated": false,
+ "publish_ig": true,
+ "writer_model": "gemini:gemini-2.5-flash",
+ "critic_model": "groq:qwen/qwen3.8-27b",
+ "story_media_url": "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-02/morning/20261202-mo-6bbc97/story_1080x1920.png",
+ "quality_score": 8.0,
+ "attempts": 2,
+ "evergreen": false,
+ "telegram_message_id": 463,
+ "fb_post_id": "",
+ "ig_media_id": "",
+ "fb_story_id": "",
+ "ig_story_id": "",
+ "review_note": "",
+ "error": "",
+ "created_at": "2026-12-01T04:44:44+00:00",
+ "published_at": "",
+ "utm_url": "https://storyvocabs.com/?utm_source=facebook&utm_medium=social&utm_campaign=confusables&utm_content=1202"
+}
