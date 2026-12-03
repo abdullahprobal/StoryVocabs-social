@@ -1,0 +1,44 @@
+{
+ "id": "20261204-ev-e6f3b3",
+ "date": "2026-12-04",
+ "slot": "evening",
+ "pillar": "offer",
+ "status": "pending",
+ "hook_style": "exam_angle",
+ "content": {
+  "pillar": "offer",
+  "kind": "uni_trial",
+  "headline_bn": "ইউনিভার্সিটির মেইল থাকলে ৭ দিন প্রো ফ্রি",
+  "body_bn": "ভার্সিটির মেইল দিয়ে সাইন আপ করলেই ৭ দিনের ফ্রি ট্রায়াল পাবে। ট্রায়াল চলাকালীন বা শেষ হওয়ার ২৪ ঘণ্টার মধ্যে লাইফটাইম প্ল্যানে ৫০% এবং বাকিগুলোতে ২৫% ছাড় পাবে।",
+  "detail_line": "7 days free · uni email"
+ },
+ "caption_fb": "ভার্সিটির মেইল দিয়ে সাইন আপ করলেই ৭ দিনের প্রো ট্রায়াল\n\nট্রায়াল চলাকালীন বা ২৪ ঘণ্টার মধ্যে লাইফটাইম প্ল্যানে ৫০% ছাড় পাবে।\n\nবাকি প্ল্যানগুলোতে ২৫% ছাড় থাকছে একই সময়ে।\n\nপেমেন্টের ঝামেলা ছাড়াই বিকাশ, নগদ বা রকেটে করতে পারবে।\n\nতোমার ভার্সিটি মেইলটা কি এখনো অ্যাক্টিভ আছে?\n\n৩টি প্যাক ফ্রি — লিংকে গিয়ে শুরু করো\nstoryvocabs.com/free/1204\n\n#StoryVocabs #EnglishVocabulary #BCS",
+ "caption_ig": "ভার্সিটির মেইল দিয়ে সাইন আপ করলেই ৭ দিনের প্রো ট্রায়াল\n\nট্রায়াল চলাকালীন বা ২৪ ঘণ্টার মধ্যে লাইফটাইম প্ল্যানে ৫০% ছাড় পাবে।\n\nবাকি প্ল্যানগুলোতে ২৫% ছাড় থাকছে একই সময়ে।\n\nপেমেন্টের ঝামেলা ছাড়াই বিকাশ, নগদ বা রকেটে করতে পারবে।\n\nতোমার ভার্সিটি মেইলটা কি এখনো অ্যাক্টিভ আছে?\n\n৩টি প্যাক ফ্রি — লিংকে গিয়ে শুরু করো — link in bio\n.\n.\n#StoryVocabs #EnglishVocabulary #BCS #BankJob #IELTS #DUIBA #Vocabulary #Bangladesh",
+ "first_comment": "",
+ "comment_delay_minutes": 0,
+ "media": [
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-04/evening/slide_01_offer.png"
+ ],
+ "media_urls": [
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-04/evening/20261204-ev-e6f3b3/slide_01_offer.png"
+ ],
+ "story_media": "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-04/evening/story_1080x1920.png",
+ "backdated": false,
+ "publish_ig": true,
+ "writer_model": "gemini:gemini-2.5-flash",
+ "critic_model": "groq:qwen/qwen3.8-27b",
+ "story_media_url": "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-04/evening/20261204-ev-e6f3b3/story_1080x1920.png",
+ "quality_score": 8.0,
+ "attempts": 2,
+ "evergreen": false,
+ "telegram_message_id": 468,
+ "fb_post_id": "",
+ "ig_media_id": "",
+ "fb_story_id": "",
+ "ig_story_id": "",
+ "review_note": "",
+ "error": "",
+ "created_at": "2026-12-03T16:38:58+00:00",
+ "published_at": "",
+ "utm_url": "https://storyvocabs.com/?utm_source=facebook&utm_medium=social&utm_campaign=offer&utm_content=1204"
+}
