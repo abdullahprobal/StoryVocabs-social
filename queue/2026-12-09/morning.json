@@ -1,0 +1,73 @@
+{
+ "id": "20261209-mo-b9e7bf",
+ "date": "2026-12-09",
+ "slot": "morning",
+ "pillar": "confusables",
+ "status": "pending",
+ "hook_style": "mistake",
+ "content": {
+  "pillar": "confusables",
+  "title_bn": "Council না Counsel — কোনটা কোথায়?",
+  "pair": [
+   {
+    "word": "Council",
+    "pos": "",
+    "difficulty": "Intermediate",
+    "phonetic": "/ˈkaʊnsəl/",
+    "gloss_bn": "কমিটি বা পরিষদ",
+    "meaning_bn": "কোনো সিদ্ধান্ত নেওয়ার জন্য বা কাজ পরিচালনার জন্য গঠিত সরকারি বা প্রাতিষ্ঠানিক দল।",
+    "meaning_en": "An official group of people elected or appointed to advise or manage something.",
+    "example": "The university <b>council</b> approved the new exam routine for final year students.",
+    "synonym": "",
+    "antonym": ""
+   },
+   {
+    "word": "Counsel",
+    "pos": "",
+    "difficulty": "Intermediate",
+    "phonetic": "/ˈkaʊnsəl/",
+    "gloss_bn": "পরামর্শ বা উপদেশ",
+    "meaning_bn": "কাউকে কোনো বিষয়ে উপদেশ দেওয়া বা দিকনির্দেশনা প্রদান করা।",
+    "meaning_en": "Advice given to someone, or the act of giving professional advice and guidance.",
+    "example": "My senior brother gave me valuable <b>counsel</b> before my IBA admission viva.",
+    "synonym": "",
+    "antonym": ""
+   }
+  ],
+  "difference_bn": "Council হলো একটা কমিটি বা গ্রুপ, আর Counsel হলো পরামর্শ বা উপদেশ দেওয়া। বানান খেয়াল রেখো: group-এর ক্ষেত্রে 'cil', আর advice-এর ক্ষেত্রে 'sel'.",
+  "memory_tip_bn": ""
+ },
+ "caption_fb": "Council আর Counsel—দুটো এক মনে করে Bank exam-এ নেগেটিভ খেয়েছিলাম।\n\nযখনই option-এ committee বোঝায়, তখন council-ই দিতে হয়।\n\nআর পরামর্শের ব্যাপার হলে counsel সিলেক্ট করতে হয়।\n\nকোন কনফিউজিং শব্দটা তোমার এখনো ভুল হয়?\n\n৩টি প্যাক ফ্রি — লিংকে গিয়ে শুরু করো\nstoryvocabs.com/mixup/1209\n\n#StoryVocabs #EnglishVocabulary #BCS",
+ "caption_ig": "Council আর Counsel—দুটো এক মনে করে Bank exam-এ নেগেটিভ খেয়েছিলাম।\n\nযখনই option-এ committee বোঝায়, তখন council-ই দিতে হয়।\n\nআর পরামর্শের ব্যাপার হলে counsel সিলেক্ট করতে হয়।\n\nকোন কনফিউজিং শব্দটা তোমার এখনো ভুল হয়?\n\n৩টি প্যাক ফ্রি — লিংকে গিয়ে শুরু করো — link in bio\n.\n.\n#StoryVocabs #EnglishVocabulary #BCS #BankJob #IELTS #DUAdmission #Vocabulary #EnglishGrammar",
+ "first_comment": "",
+ "comment_delay_minutes": 0,
+ "media": [
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-09/morning/slide_01_cover.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-09/morning/slide_02_pair.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-09/morning/slide_03_rule.png"
+ ],
+ "media_urls": [
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-09/morning/20261209-mo-b9e7bf/slide_01_cover.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-09/morning/20261209-mo-b9e7bf/slide_02_pair.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-09/morning/20261209-mo-b9e7bf/slide_03_rule.png"
+ ],
+ "story_media": "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-09/morning/story_1080x1920.png",
+ "backdated": false,
+ "publish_ig": true,
+ "writer_model": "gemini:gemini-2.5-flash",
+ "critic_model": "groq:qwen/qwen3.8-27b",
+ "story_media_url": "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-09/morning/20261209-mo-b9e7bf/story_1080x1920.png",
+ "quality_score": 9.0,
+ "attempts": 2,
+ "evergreen": false,
+ "telegram_message_id": 481,
+ "fb_post_id": "",
+ "ig_media_id": "",
+ "fb_story_id": "",
+ "ig_story_id": "",
+ "review_note": "",
+ "error": "",
+ "created_at": "2026-12-08T03:33:51+00:00",
+ "published_at": "",
+ "utm_url": "https://storyvocabs.com/?utm_source=facebook&utm_medium=social&utm_campaign=confusables&utm_content=1209"
+}
