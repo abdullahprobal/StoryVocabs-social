@@ -3,7 +3,7 @@
  "date": "2026-12-09",
  "slot": "morning",
  "pillar": "confusables",
- "status": "pending",
+ "status": "published",
  "hook_style": "mistake",
  "content": {
   "pillar": "confusables",
@@ -61,13 +61,13 @@
  "attempts": 2,
  "evergreen": false,
  "telegram_message_id": 481,
- "fb_post_id": "",
- "ig_media_id": "",
- "fb_story_id": "",
+ "fb_post_id": "1030385866825671_122137949054846512",
+ "ig_media_id": "18137538859740895",
+ "fb_story_id": "1691309839295625",
  "ig_story_id": "",
  "review_note": "",
  "error": "",
  "created_at": "2026-12-08T03:33:51+00:00",
- "published_at": "",
+ "published_at": "2026-12-09T15:05:59+00:00",
  "utm_url": "https://storyvocabs.com/?utm_source=facebook&utm_medium=social&utm_campaign=confusables&utm_content=1209"
 }
