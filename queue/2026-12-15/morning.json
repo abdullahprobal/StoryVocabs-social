@@ -1,0 +1,106 @@
+{
+ "id": "20261215-mo-8b9f8d",
+ "date": "2026-12-15",
+ "slot": "morning",
+ "pillar": "news_word",
+ "status": "pending",
+ "hook_style": "mistake",
+ "content": {
+  "pillar": "news_word",
+  "headline_en": "Writers struggle to [[articulate]] the charm of old Bengali ads.",
+  "headline_bn": "পুরোনো বাঙালি বিজ্ঞাপনের সৌন্দর্য প্রকাশ করা কঠিন।",
+  "hero_word": "articulate",
+  "hero_gloss_bn": "স্পষ্ট করে বলা",
+  "story_slides": [
+   {
+    "section_label": "The story",
+    "paragraph": "Old Bengali advertisements held a unique place in urban and rural culture. People often fail to [[articulate|স্পষ্ট করা]] the exact charm of those vintage posters and handbills. Writers try to [[envision|কল্পনা করা]] the rustic markets and village scenes where slogans once echoed. Yet, modern copywriters must master [[brevity|সংক্ষেপতা]] while designing fast digital campaigns, leaving little room for the sprawling narratives of the past."
+   }
+  ],
+  "words": [
+   {
+    "word": "Brevity",
+    "pos": "noun",
+    "difficulty": "Advanced",
+    "phonetic": "/ˈbrɛvɪti/",
+    "gloss_bn": "সংক্ষেপতা",
+    "meaning_bn": "অল্প কথায় কোনো কিছু শেষ করার গুণ।",
+    "meaning_en": "The quality of being brief in duration or expression.",
+    "example": "University assignment instructions always emphasize <b>brevity</b> over unnecessary details.",
+    "synonym": "shortness, conciseness, brevity",
+    "antonym": "length, complexity"
+   },
+   {
+    "word": "Articulate",
+    "pos": "verb",
+    "difficulty": "Beginner",
+    "phonetic": "/ɑːrˈtɪkjʊleɪt/",
+    "gloss_bn": "স্পষ্ট করে বলা",
+    "meaning_bn": "মনের ভাব পরিষ্কারভাবে প্রকাশ করা।",
+    "meaning_en": "To express thoughts, ideas, or feelings in a clear and effective manner.",
+    "example": "During the viva, the student failed to <b>articulate</b> his research points properly.",
+    "synonym": "express, communicate, articulate",
+    "antonym": "inarticulate, unclear"
+   },
+   {
+    "word": "Envision",
+    "pos": "verb",
+    "difficulty": "Beginner",
+    "phonetic": "/ɪnˈvɪʒən/",
+    "gloss_bn": "কল্পনা করা",
+    "meaning_bn": "মনে মনে কোনো কিছুর ছবি বা ধারণা তৈরি করা।",
+    "meaning_en": "To form a mental image or concept of something.",
+    "example": "It is hard to <b>envision</b> Dhaka city without heavy traffic jams.",
+    "synonym": "imagine, picture, conceptualize",
+    "antonym": "dismiss, ignore"
+   }
+  ],
+  "category": {
+   "en": "Bangladesh",
+   "bn": "বাংলাদেশ",
+   "icon": "🇧🇩"
+  },
+  "source_title": "The forgotten art of Bengali advertising",
+  "source_url": "https://www.thedailystar.net/slow-reads/focus/news/the-forgotten-art-bengali-advertising-4177626",
+  "topic": "The forgotten art of Bengali advertising"
+ },
+ "caption_fb": "Viva-তে ভাবলাম যা আছে কপালে, সব গুছিয়ে বলব — কিন্তু articulate করতে পারিনি ঠিকমতো।\n\nArticulate মানে মনের কথা স্পষ্ট করে বলা। ঘেঁটে ফেলা না, গোছানো করে মুখে আনা।\n\nIELTS speaking-এ কোনো ইস্যু নিয়ে কথা বলার সময় এই ওয়ার্ডটা মাথায় আসতেই হয়।\n\nকোন টপিক নিয়ে কথা বলতে গেলেই তোমার গুছিয়ে বলতে সমস্যা হয়?\n\n৩টি প্যাক ফ্রি — লিংকে গিয়ে শুরু করো\nstoryvocabs.com/words/1215\n\n#StoryVocabs #EnglishVocabulary #BCS",
+ "caption_ig": "Viva-তে ভাবলাম যা আছে কপালে, সব গুছিয়ে বলব — কিন্তু articulate করতে পারিনি ঠিকমতো।\n\nArticulate মানে মনের কথা স্পষ্ট করে বলা। ঘেঁটে ফেলা না, গোছানো করে মুখে আনা।\n\nIELTS speaking-এ কোনো ইস্যু নিয়ে কথা বলার সময় এই ওয়ার্ডটা মাথায় আসতেই হয়।\n\nকোন টপিক নিয়ে কথা বলতে গেলেই তোমার গুছিয়ে বলতে সমস্যা হয়?\n\n৩টি প্যাক ফ্রি — লিংকে গিয়ে শুরু করো — link in bio\n.\n.\n#StoryVocabs #EnglishVocabulary #BCS #BankJob #IELTS #IELTSPreparation #DUAdmission #Vocabulary",
+ "first_comment": "📰 Source: The forgotten art of Bengali advertising\nhttps://www.thedailystar.net/slow-reads/focus/news/the-forgotten-art-bengali-advertising-4177626",
+ "comment_delay_minutes": 0,
+ "media": [
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-15/morning/slide_01_cover.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-15/morning/slide_02_story.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-15/morning/slide_03_word_1.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-15/morning/slide_04_word_2.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-15/morning/slide_05_word_3.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-15/morning/slide_06_recap.png"
+ ],
+ "media_urls": [
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-15/morning/20261215-mo-8b9f8d/slide_01_cover.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-15/morning/20261215-mo-8b9f8d/slide_02_story.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-15/morning/20261215-mo-8b9f8d/slide_03_word_1.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-15/morning/20261215-mo-8b9f8d/slide_04_word_2.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-15/morning/20261215-mo-8b9f8d/slide_05_word_3.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-15/morning/20261215-mo-8b9f8d/slide_06_recap.png"
+ ],
+ "story_media": "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-15/morning/story_1080x1920.png",
+ "backdated": false,
+ "publish_ig": true,
+ "writer_model": "gemini:gemini-2.5-flash",
+ "critic_model": "groq:qwen/qwen3.8-27b",
+ "story_media_url": "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-15/morning/20261215-mo-8b9f8d/story_1080x1920.png",
+ "quality_score": 8.0,
+ "attempts": 1,
+ "evergreen": false,
+ "telegram_message_id": 501,
+ "fb_post_id": "",
+ "ig_media_id": "",
+ "fb_story_id": "",
+ "ig_story_id": "",
+ "review_note": "",
+ "error": "",
+ "created_at": "2026-12-14T05:06:53+00:00",
+ "published_at": "",
+ "utm_url": "https://storyvocabs.com/?utm_source=facebook&utm_medium=social&utm_campaign=news_word&utm_content=1215"
+}
