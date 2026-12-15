@@ -1,0 +1,73 @@
+{
+ "id": "20261216-mo-19af6c",
+ "date": "2026-12-16",
+ "slot": "morning",
+ "pillar": "confusables",
+ "status": "pending",
+ "hook_style": "question",
+ "content": {
+  "pillar": "confusables",
+  "title_bn": "Amoral আর Immoral এক মনে হয়?",
+  "pair": [
+   {
+    "word": "Amoral",
+    "pos": "adjective",
+    "difficulty": "Advanced",
+    "phonetic": "/eɪˈmɔːrəl/",
+    "gloss_bn": "নৈতিকতাবর্জিত",
+    "meaning_bn": "যাদের ভালো-মন্দের কোনো ধারণাই নেই বা যারা নৈতিকতা মানে না।",
+    "meaning_en": "Not concerned with or influenced by any moral principles.",
+    "example": "A newborn baby is completely <b>amoral</b> because they don't know right from wrong yet.",
+    "synonym": "immoral, unethical, unprincipled",
+    "antonym": "moral, ethical, principled"
+   },
+   {
+    "word": "Immoral",
+    "pos": "",
+    "difficulty": "Intermediate",
+    "phonetic": "/ɪˈmɔːrəl/",
+    "gloss_bn": "পাপী বা অসৎ",
+    "meaning_bn": "জেনেেশুনে জেনেশুনে খারাপ কাজ করা বা নীতিবিরোধী কিছু করা।",
+    "meaning_en": "Not conforming to accepted standards of morality; knowingly wrong.",
+    "example": "Cheating in the university exam is clearly an <b>immoral</b> act.",
+    "synonym": "",
+    "antonym": ""
+   }
+  ],
+  "difference_bn": "Amoral মানে নৈতিকতার ধার ধারে না, আর Immoral মানে জেনেশুনে খারাপ কাজ করা।",
+  "memory_tip_bn": ""
+ },
+ "caption_fb": "Amoral আর Immoral দেখলে কি option দাগাতে গিয়ে হাত কেঁপে ওঠে?\n\nবিসিএস বা ব্যাংকের পরীক্ষায় এই দুটো সামনে এলে মাথা গুলিয়ে যাওয়া খুব স্বাভাবিক।\n\nAmoral মানে সে ভালো-মন্দের ধার ধারে না, আর immoral মানে সে জেনেশুনে খারাপ কাজটা করছে।\n\nবাক্যের context বুঝতে না পারলে এক নম্বর মিস যাওয়া সময়ের ব্যাপার মাত্র।\n\nকোনটা তোমার বেশি গোলমেলে লাগে — amoral নাকি immoral?\n\nপোস্টটা Save করে রাখো, কালকে আবার দেখো\nstoryvocabs.com/mixup/1216\n\n#StoryVocabs #EnglishVocabulary #BCS",
+ "caption_ig": "Amoral আর Immoral দেখলে কি option দাগাতে গিয়ে হাত কেঁপে ওঠে?\n\nবিসিএস বা ব্যাংকের পরীক্ষায় এই দুটো সামনে এলে মাথা গুলিয়ে যাওয়া খুব স্বাভাবিক।\n\nAmoral মানে সে ভালো-মন্দের ধার ধারে না, আর immoral মানে সে জেনেশুনে খারাপ কাজটা করছে।\n\nবাক্যের context বুঝতে না পারলে এক নম্বর মিস যাওয়া সময়ের ব্যাপার মাত্র।\n\nকোনটা তোমার বেশি গোলমেলে লাগে — amoral নাকি immoral?\n\nপোস্টটা Save করে রাখো, কালকে আবার দেখো — link in bio\n.\n.\n#StoryVocabs #EnglishVocabulary #BCS #BankJob #IELTS #Confusables #DUAdmission #Admission",
+ "first_comment": "",
+ "comment_delay_minutes": 0,
+ "media": [
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-16/morning/slide_01_cover.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-16/morning/slide_02_pair.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-16/morning/slide_03_rule.png"
+ ],
+ "media_urls": [
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-16/morning/20261216-mo-19af6c/slide_01_cover.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-16/morning/20261216-mo-19af6c/slide_02_pair.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-16/morning/20261216-mo-19af6c/slide_03_rule.png"
+ ],
+ "story_media": "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-16/morning/story_1080x1920.png",
+ "backdated": false,
+ "publish_ig": true,
+ "writer_model": "gemini:gemini-2.5-flash",
+ "critic_model": "groq:qwen/qwen3.8-27b",
+ "story_media_url": "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-16/morning/20261216-mo-19af6c/story_1080x1920.png",
+ "quality_score": 8.0,
+ "attempts": 2,
+ "evergreen": false,
+ "telegram_message_id": 510,
+ "fb_post_id": "",
+ "ig_media_id": "",
+ "fb_story_id": "",
+ "ig_story_id": "",
+ "review_note": "",
+ "error": "",
+ "created_at": "2026-12-15T11:30:02+00:00",
+ "published_at": "",
+ "utm_url": "https://storyvocabs.com/?utm_source=facebook&utm_medium=social&utm_campaign=confusables&utm_content=1216"
+}
