@@ -19,6 +19,9 @@ on:
       dry_run:
         type: boolean
         default: false
+      campaign:
+        description: "Folder in campaigns/ to schedule on Facebook (nothing else runs)"
+        required: false
 
 concurrency:
   group: social-state
@@ -64,6 +67,7 @@ jobs:
       IN_DATE: ${{ inputs.date }}
       IN_SLOT: ${{ inputs.slot }}
       IN_COMMENTS: ${{ inputs.comments_only }}
+      IN_CAMPAIGN: ${{ inputs.campaign }}
       EVENT_NAME: ${{ github.event_name }}
     steps:
       - uses: actions/checkout@v4
@@ -73,7 +77,14 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - name: Schedule campaign
+        if: inputs.campaign != ''
+        run: |
+          [[ "$IN_CAMPAIGN" =~ ^[a-z0-9-]+$ ]]
+          pip install -q -r requirements.txt
+          python "campaigns/$IN_CAMPAIGN/schedule.py"
       - name: Anything due?
+        if: ${{ !inputs.campaign }}
         id: due
         run: |
           if [ "$EVENT_NAME" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
