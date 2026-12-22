@@ -1,0 +1,73 @@
+{
+ "id": "20261223-mo-213287",
+ "date": "2026-12-23",
+ "slot": "morning",
+ "pillar": "confusables",
+ "status": "pending",
+ "hook_style": "bold_true",
+ "content": {
+  "pillar": "confusables",
+  "title_bn": "Continual আর Continuous গুলিয়ে ফেলো না!",
+  "pair": [
+   {
+    "word": "Continual",
+    "pos": "",
+    "difficulty": "Intermediate",
+    "phonetic": "/kənˈtɪnjuəl/",
+    "gloss_bn": "বিরতি দিয়ে বারবার",
+    "meaning_bn": "মাঝে মাঝে থেমে থেমে আবার ঘটা বা বারবার আসা।",
+    "meaning_en": "Happening repeatedly, with breaks or intervals in between.",
+    "example": "The <b>continual</b> power cuts during our exam prep drove everyone crazy.",
+    "synonym": "",
+    "antonym": ""
+   },
+   {
+    "word": "Continuous",
+    "pos": "",
+    "difficulty": "Intermediate",
+    "phonetic": "/kənˈtɪnjuəs/",
+    "gloss_bn": "একটানা",
+    "meaning_bn": "কোনো রকম থামানো বা বিরতি ছাড়াই চলতে থাকা।",
+    "meaning_en": "Happening without any pause, break, or interruption whatsoever.",
+    "example": "We had <b>continuous</b> rain for three hours straight during our coaching class.",
+    "synonym": "",
+    "antonym": ""
+   }
+  ],
+  "difference_bn": "Continual মানে মাঝে থেমে থেমে বারবার হওয়া, আর Continuous মানে একটানা কোনো থামাথামি ছাড়া চলা।",
+  "memory_tip_bn": ""
+ },
+ "caption_fb": "Continual আর continuous-এর প্যাঁচটা পরীক্ষায় আজও অনেকের নম্বর কাটে\n\nআগে ভাবতাম দুটো একই কথা — একটা লিখলেই হলো।\n\nকিন্তু Bank exam-এর sentence completion বা IELTS listening-এ ধরা খাই.\n\nContinual মানে বৃষ্টি পড়ছে তো পড়ছে, মাঝে একটু থেমে আবার শুরু হচ্ছে।\n\nআর continuous মানে মাঝখানে কোনো গ্যাপ নেই, একদম একটaut চলায়মান।\n\nকোনটা কোথায় বসবে বুঝে গেছো তো?\n\nপোস্টটা Save করে রাখো, কালকে আবার দেখো\nstoryvocabs.com/mixup/1223\n\n#StoryVocabs #EnglishVocabulary #BCS",
+ "caption_ig": "Continual আর continuous-এর প্যাঁচটা পরীক্ষায় আজও অনেকের নম্বর কাটে\n\nআগে ভাবতাম দুটো একই কথা — একটা লিখলেই হলো।\n\nকিন্তু Bank exam-এর sentence completion বা IELTS listening-এ ধরা খাই.\n\nContinual মানে বৃষ্টি পড়ছে তো পড়ছে, মাঝে একটু থেমে আবার শুরু হচ্ছে।\n\nআর continuous মানে মাঝখানে কোনো গ্যাপ নেই, একদম একটaut চলায়মান।\n\nকোনটা কোথায় বসবে বুঝে গেছো তো?\n\nপোস্টটা Save করে রাখো, কালকে আবার দেখো — link in bio\n.\n.\n#StoryVocabs #EnglishVocabulary #BCS #BankJob #IELTS #Confusables #AdmissionTest #Admission",
+ "first_comment": "",
+ "comment_delay_minutes": 0,
+ "media": [
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-23/morning/slide_01_cover.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-23/morning/slide_02_pair.png",
+  "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-23/morning/slide_03_rule.png"
+ ],
+ "media_urls": [
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-23/morning/20261223-mo-213287/slide_01_cover.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-23/morning/20261223-mo-213287/slide_02_pair.png",
+  "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-23/morning/20261223-mo-213287/slide_03_rule.png"
+ ],
+ "story_media": "/home/runner/work/StoryVocabs-social/StoryVocabs-social/output/2026-12-23/morning/story_1080x1920.png",
+ "backdated": false,
+ "publish_ig": true,
+ "writer_model": "gemini:gemini-2.5-flash",
+ "critic_model": "groq:qwen/qwen3.8-27b",
+ "story_media_url": "https://raw.githubusercontent.com/abdullahprobal/storyvocabs-media/main/2026-12-23/morning/20261223-mo-213287/story_1080x1920.png",
+ "quality_score": 8.0,
+ "attempts": 2,
+ "evergreen": false,
+ "telegram_message_id": 566,
+ "fb_post_id": "",
+ "ig_media_id": "",
+ "fb_story_id": "",
+ "ig_story_id": "",
+ "review_note": "",
+ "error": "",
+ "created_at": "2026-12-22T20:30:55+00:00",
+ "published_at": "",
+ "utm_url": "https://storyvocabs.com/?utm_source=facebook&utm_medium=social&utm_campaign=confusables&utm_content=1223"
+}
